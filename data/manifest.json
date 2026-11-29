@@ -1,0 +1,56 @@
+[
+  {
+    "table": "fact_order_fulfillment",
+    "rows": 99092,
+    "files": 4,
+    "size_mb": 9.929
+  },
+  {
+    "table": "fact_sales_item",
+    "rows": 112279,
+    "files": 5,
+    "size_mb": 4.229
+  },
+  {
+    "table": "fact_payment",
+    "rows": 103520,
+    "files": 5,
+    "size_mb": 3.355
+  },
+  {
+    "table": "fact_review",
+    "rows": 98879,
+    "files": 4,
+    "size_mb": 5.386
+  },
+  {
+    "table": "dim_location",
+    "rows": 15244,
+    "files": 1,
+    "size_mb": 0.32
+  },
+  {
+    "table": "dim_order_status",
+    "rows": 9,
+    "files": 1,
+    "size_mb": 0.004
+  },
+  {
+    "table": "dim_delivery_status",
+    "rows": 5,
+    "files": 1,
+    "size_mb": 0.004
+  },
+  {
+    "table": "dim_seller",
+    "rows": 3096,
+    "files": 1,
+    "size_mb": 0.079
+  },
+  {
+    "table": "dim_customer",
+    "rows": 95775,
+    "files": 4,
+    "size_mb": 2.188
+  }
+]
